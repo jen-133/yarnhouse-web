@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import LegalShell from "../_components/LegalShell";
 
 export const metadata: Metadata = {
@@ -44,7 +45,7 @@ export default function Support() {
       <h2>Other resources</h2>
       <ul>
         <li>
-          <a href="/privacy">Privacy Policy</a>
+          <Link href="/privacy">Privacy Policy</Link>
         </li>
       </ul>
     </LegalShell>

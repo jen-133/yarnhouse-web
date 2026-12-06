@@ -12,4 +12,6 @@ npm run dev   # http://localhost:3000
 npm run build
 ```
 
-배포는 Vercel 등에 이 폴더를 연결 (sayclip-web 과 같은 방식).
+배포: GitHub Pages (jen-133/yarnhouse-web, 공개 저장소). main 에 올리면 `.github/workflows/pages.yml` 이 정적 빌드(`out/`)를 배포.
+주소: https://jen-133.github.io/yarnhouse-web/privacy/ · /support/
+⚠ app-ads.txt 는 사이트 맨 위(도메인 루트)에 있어야 AdMob 이 읽는데, 여기선 /yarnhouse-web/ 아래라 안 읽힘 — 출시 전에 따로 해결.
