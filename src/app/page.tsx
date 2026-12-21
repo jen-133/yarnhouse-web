@@ -13,6 +13,7 @@ export default function Home() {
         </p>
         <nav className="mt-4 flex gap-6 text-sm font-medium text-zinc-700 dark:text-zinc-300">
           <Link href="/privacy">Privacy Policy</Link>
+          <Link href="/terms">Terms of Service</Link>
           <Link href="/support">Support</Link>
         </nav>
       </main>
