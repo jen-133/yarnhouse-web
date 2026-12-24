@@ -272,7 +272,7 @@ export default function PrivacyPolicy() {
       <ul>
         <li>Operator: Darak</li>
         <li>
-          Email: <a href="mailto:wer2774@gmail.com">wer2774@gmail.com</a>
+          Email: <a href="mailto:jennie.appreview@gmail.com">jennie.appreview@gmail.com</a>
         </li>
       </ul>
 

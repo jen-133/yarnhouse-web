@@ -57,7 +57,7 @@ export default function TermsPage() {
       <h2>5. Contact</h2>
       <p>
         For help with Yarn House or questions about these terms, email{" "}
-        <a href="mailto:133.seoyoung@gmail.com">133.seoyoung@gmail.com</a>.
+        <a href="mailto:jennie.appreview@gmail.com">jennie.appreview@gmail.com</a>.
       </p>
     </LegalShell>
   );

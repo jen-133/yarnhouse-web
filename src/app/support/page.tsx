@@ -18,7 +18,7 @@ export default function Support() {
       <h2>Contact us</h2>
       <p>
         Email us at{" "}
-        <a href="mailto:133.seoyoung@gmail.com">133.seoyoung@gmail.com</a>
+        <a href="mailto:jennie.appreview@gmail.com">jennie.appreview@gmail.com</a>
         {" "}
         and we&rsquo;ll get back to you as soon as we can.
       </p>
