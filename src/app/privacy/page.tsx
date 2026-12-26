@@ -10,7 +10,7 @@ export default function PrivacyPolicy() {
   return (
     <LegalShell
       title="Privacy Policy"
-      effective="Effective date: December 6, 2026"
+      effective="Effective date: December 27, 2026"
     >
       <p>
         This Privacy Policy explains how the Yarn House app (&ldquo;the
@@ -21,24 +21,27 @@ export default function PrivacyPolicy() {
       <div className="legal-callout">
         <strong>In short</strong>
         <p>
-          Yarn House has no sign-up and no login. We do not collect your name,
-          email, or any information that identifies you. Your game progress is
-          stored only on your device. The app shows ads through Google AdMob,
-          which may use your device&rsquo;s advertising identifier to show and
-          measure ads; personalized ads are shown only where you have given
-          consent. Purchases are handled by the Apple App Store or Google Play.
+          Yarn House has no sign-up and no login, and we do not ask for your
+          name, email, or phone number. Your game progress is saved on your
+          device and, where available, in your own iCloud or Google backup. We
+          use Google Analytics for Firebase to understand how the game is
+          played and Firebase Crashlytics to fix crashes. The app shows ads
+          through Google AdMob, which may use your device&rsquo;s advertising
+          identifier. Purchases are handled by the Apple App Store or Google
+          Play.
         </p>
       </div>
 
       <h2>1. Information we collect</h2>
       <p>
-        We do not collect any personally identifiable information such as your
-        name, email address, or phone number. There is no account to create and
-        no sign-in.
+        There is no account to create and no sign-in, and the app does not ask
+        for your name, email address, or phone number. The app does send
+        technical and gameplay data, described in Sections 2 to 5, to the
+        services that provide ads, analytics, and crash reports.
       </p>
       <p>
-        The following data is stored on your device. We do not read it or keep
-        it on our servers:
+        The following game data is saved on your device. We do not keep a copy
+        of it on servers of our own:
       </p>
       <div className="legal-table">
         <table>
@@ -58,22 +61,37 @@ export default function PrivacyPolicy() {
             <tr>
               <td>Items</td>
               <td>On your device</td>
-              <td>How many in-game tools you have</td>
+              <td>How many coins and in-game tools you have</td>
             </tr>
             <tr>
               <td>Settings</td>
               <td>On your device</td>
-              <td>Tips you have already seen and similar preferences</td>
+              <td>Language, sound, tips you have already seen, and similar preferences</td>
             </tr>
             <tr>
               <td>Purchase status</td>
               <td>On your device / Apple / Google</td>
-              <td>Whether you have bought ad removal</td>
+              <td>Which one-time purchases you have made, such as ad removal</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p>All of this data is removed when you delete the app.</p>
+      <ul>
+        <li>
+          iOS: If iCloud is on for Yarn House, a copy of this game data is saved
+          in your own iCloud account so you can continue after reinstalling or
+          on another device. We cannot see it.
+        </li>
+        <li>
+          Android: If device backup is on, Android may include this game data
+          in your own Google backup. We cannot see it.
+        </li>
+        <li>
+          Deleting the app removes the data on your device. Copies in your
+          iCloud or Google backup are managed in your Apple or Google account
+          settings.
+        </li>
+      </ul>
 
       <h2>2. Advertising</h2>
       <p>
@@ -119,8 +137,8 @@ export default function PrivacyPolicy() {
           or Switzerland, the app asks for your consent through Google&rsquo;s
           consent message before ads are personalized. On iOS, the app asks for
           permission to track through Apple&rsquo;s App Tracking Transparency
-          prompt. If you do not give consent or permission, you will still see
-          ads, but they will not be personalized.
+          prompt. If you do not give consent or permission where it is asked for,
+          you will still see ads, but they will not be personalized.
         </li>
         <li>
           We do not receive or store your advertising identifier ourselves, and
@@ -142,18 +160,75 @@ export default function PrivacyPolicy() {
 
       <h2>3. Purchases</h2>
       <p>
-        You can buy ad removal inside the app. Payments are processed by the
-        Apple App Store or Google Play. Payment details such as your card number
-        are handled by Apple or Google and are never shared with us. Whether you
-        have made a purchase is checked with the store so it can be restored
-        after reinstalling the app.
+        You can buy coins, item bundles, and the removal of ads between levels
+        inside the app. Payments are processed by the Apple App Store or Google
+        Play. Payment details such as your card number
+        are handled by Apple or Google and are never shared with us. The app
+        checks with the store which one-time purchases you have made so they can
+        be restored after reinstalling the app.
+      </p>
+      <p>
+        When a purchase is completed, the app records the product, price,
+        currency, and the store&rsquo;s transaction number in Google Analytics
+        (Section 4) so we can understand sales.
       </p>
 
-      <h2>4. Analytics</h2>
+      <h2>4. Analytics and crash reports</h2>
       <p>
-        The app does not currently use a separate analytics service. If we add
-        one to understand how the game is played, we will update this policy
-        before doing so.
+        We use Google Analytics for Firebase to see how the game is played and
+        where it is too hard, and Firebase Crashlytics to find and fix crashes.
+        Both are operated by Google LLC (USA). They collect the following:
+      </p>
+      <div className="legal-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>What it is</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gameplay</td>
+              <td>
+                Levels started, finished, or restarted, time played, tools and
+                coins earned or used, ads watched, shop visits, and purchases
+              </td>
+            </tr>
+            <tr>
+              <td>App settings and status</td>
+              <td>
+                Language, highest level reached, and whether ads between levels
+                have been removed
+              </td>
+            </tr>
+            <tr>
+              <td>App identifiers</td>
+              <td>
+                A random ID created for each installation of the app and, on
+                iOS, the Identifier for Vendors (IDFV)
+              </td>
+            </tr>
+            <tr>
+              <td>Device / environment</td>
+              <td>
+                Device model, OS version, app version, and general location
+                (such as country or city) derived from the IP address
+              </td>
+            </tr>
+            <tr>
+              <td>Crash reports</td>
+              <td>
+                What went wrong in the app, the level being played, and device
+                state such as memory and storage size
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        We do not use your advertising identifier for analytics, and we do not
+        attach your name, email, or any account to this data.
       </p>
 
       <h2>5. Data processed by our providers</h2>
@@ -175,10 +250,10 @@ export default function PrivacyPolicy() {
           <tbody>
             <tr>
               <td>Apple Inc.</td>
-              <td>App distribution, in-app purchases</td>
+              <td>App distribution, in-app purchases, iCloud saves</td>
               <td>
-                Payment and transaction data (not visible to us), device and
-                usage data
+                Payment details (not visible to us), transaction data, device
+                and usage data, game data saved in your iCloud
               </td>
               <td>USA</td>
             </tr>
@@ -192,12 +267,27 @@ export default function PrivacyPolicy() {
               <td>USA</td>
             </tr>
             <tr>
-              <td>Google LLC (Google Play)</td>
-              <td>App distribution, in-app purchases (Android)</td>
+              <td>Google LLC (Firebase, Google Analytics)</td>
+              <td>Analytics and crash reports</td>
               <td>
-                Payment and transaction data (not visible to us), device and
-                usage data
+                Gameplay data, app identifiers, device data, general location,
+                purchase records, crash reports
               </td>
+              <td>USA</td>
+            </tr>
+            <tr>
+              <td>Google LLC (Google Play)</td>
+              <td>App distribution, in-app purchases, backup (Android)</td>
+              <td>
+                Payment details (not visible to us), transaction data, device
+                and usage data, game data in your Google backup
+              </td>
+              <td>USA</td>
+            </tr>
+            <tr>
+              <td>GitHub, Inc.</td>
+              <td>Hosting new levels the app downloads, and this website</td>
+              <td>IP address and basic request data</td>
               <td>USA</td>
             </tr>
           </tbody>
@@ -225,20 +315,50 @@ export default function PrivacyPolicy() {
             https://policies.google.com/privacy
           </a>
         </li>
+        <li>
+          Firebase:{" "}
+          <a
+            href="https://firebase.google.com/support/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://firebase.google.com/support/privacy
+          </a>
+        </li>
+        <li>
+          GitHub:{" "}
+          <a
+            href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub General Privacy Statement
+          </a>
+        </li>
       </ul>
 
       <h2>6. Data retention</h2>
-      <p>
-        We do not collect or store your personal data on any server. Game data
-        kept on your device is deleted when you delete the app. Data processed
-        by Google for advertising is retained under Google&rsquo;s policies.
-      </p>
+      <ul>
+        <li>
+          Game data on your device: until you delete the app. See Section 1 for
+          copies in iCloud or Google backup.
+        </li>
+        <li>
+          Analytics data linked to app identifiers: up to 14 months in Google
+          Analytics. Combined statistics that do not identify a device may be
+          kept longer.
+        </li>
+        <li>Crash reports: 90 days in Firebase Crashlytics.</li>
+        <li>
+          Advertising data: kept by Google under Google&rsquo;s policies.
+        </li>
+      </ul>
 
       <h2>7. Cookies and tracking</h2>
       <p>
         The app does not use cookies. Advertising identifiers are used by Google
-        AdMob as described in Section 2, and only for personalized ads where you
-        have given consent or permission.
+        AdMob as described in Section 2. On iOS, the advertising identifier is
+        available only if you allow tracking.
       </p>
 
       <h2>8. Your choices</h2>
@@ -252,8 +372,17 @@ export default function PrivacyPolicy() {
           device&rsquo;s Google settings under Ads.
         </li>
         <li>
-          You can erase all game data stored on your device by deleting the
+          You can erase the game data stored on your device by deleting the
           app.
+        </li>
+        <li>
+          iOS: You can stop saving to iCloud by turning Yarn House off in your
+          iCloud settings.
+        </li>
+        <li>
+          You can ask us about access to or deletion of analytics data by
+          email. Because we do not know who you are, we may need details from
+          you to find it, and may not always be able to.
         </li>
         <li>
           For any other privacy question, contact us at the address below.
@@ -283,9 +412,9 @@ export default function PrivacyPolicy() {
 
       <hr />
       <p className="text-sm text-zinc-500">
-        Published: December 6, 2026
+        First published: December 6, 2026
         <br />
-        Effective: December 6, 2026
+        Last updated and effective: December 27, 2026
       </p>
     </LegalShell>
   );
