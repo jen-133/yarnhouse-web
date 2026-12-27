@@ -230,6 +230,21 @@ export default function PrivacyPolicy() {
         We do not use your advertising identifier for analytics, and we do not
         attach your name, email, or any account to this data.
       </p>
+      <p>
+        In the European Economic Area, the United Kingdom, and Switzerland:
+      </p>
+      <ul>
+        <li>
+          Analytics stays off until you have answered Google&rsquo;s consent
+          message.
+        </li>
+        <li>
+          App identifiers are used for analytics only if you consent. If you do
+          not, the app may still send gameplay events to Google Analytics, but
+          without app identifiers.
+        </li>
+        <li>We do not collect crash reports.</li>
+      </ul>
 
       <h2>5. Data processed by our providers</h2>
       <p>
@@ -363,6 +378,11 @@ export default function PrivacyPolicy() {
 
       <h2>8. Your choices</h2>
       <ul>
+        <li>
+          European Economic Area, United Kingdom, and Switzerland: You can
+          change your answer to the consent message at any time in the app,
+          under Settings &gt; Privacy choices.
+        </li>
         <li>
           iOS: You can allow or stop tracking at any time in Settings &gt;
           Privacy &amp; Security &gt; Tracking.
